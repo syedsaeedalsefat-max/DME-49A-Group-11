@@ -17,11 +17,9 @@ export interface AiUseRow {
   verification: string;
 }
 
-export const DEFAULT_REFLECTIONS: Record<string, string> = {
-  S1: '',
-  S2: '',
-  S3: '',
-};
+export const DEFAULT_REFLECTIONS: Record<string, string> = Object.fromEntries(
+  TEAM.members.map((m) => [m.role, ''])
+);
 
 export const DEFAULT_AI_RECORDS: AiUseRow[] = TEAM.members.map((m, idx) => ({
   id: `ai-row-${idx + 1}`,
@@ -159,7 +157,11 @@ export const ReportingPanel: React.FC<ReportingPanelProps> = ({
         </div>
         <div className="h-px bg-white/10" />
 
-        <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-3">
+        <div
+          className={`mt-3 grid grid-cols-1 gap-3 ${
+            TEAM.members.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-3'
+          }`}
+        >
           {TEAM.members.map((m) => (
             <div key={m.role} className="space-y-1.5">
               <label

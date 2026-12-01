@@ -63,7 +63,11 @@ export const Hero: React.FC<HeroProps> = ({ passFos, passDeflection }) => {
       </div>
 
       {/* Team Member Cards */}
-      <div className="mt-5 grid grid-cols-1 gap-3 border-t border-white/10 pt-4 md:grid-cols-3">
+      <div
+        className={`mt-5 grid grid-cols-1 gap-3 border-t border-white/10 pt-4 ${
+          TEAM.members.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-3'
+        }`}
+      >
         {TEAM.members.map((member) => (
           <div
             key={member.role}
