@@ -15,8 +15,8 @@ export const TEAM = {
   loadN: 1000,
   folderName: "DME49A_Group11_AI_Bracket_CaseStudy",
   members: [
-    { role: "S1", name: "[S1 FULL NAME]", id: "[S1 MATRIC NO]", duty: "Geometry & Model Development" },
-    { role: "S2", name: "[S2 FULL NAME]", id: "[S2 MATRIC NO]", duty: "Simulation & Verification" },
-    { role: "S3", name: "[S3 FULL NAME]", id: "[S3 MATRIC NO]", duty: "Animation & Communication" },
+    { role: "S1", name: "PAVINRAJ A/L PURAVIN DASS", id: "ALAM024132", duty: "Geometry & Model Development" },
+    { role: "S2", name: "SUDHISH", id: "ALAM024114", duty: "Simulation & Verification" },
+    { role: "S3", name: "THAMUTHAREN A/L ANBALAGAN", id: "ALAM024157", duty: "Animation & Communication" },
   ] as readonly TeamMember[],
 } as const;
